@@ -1,0 +1,188 @@
+
+body{
+    margin: 20px 50px;
+}
+
+
+
+/* HEADER START */
+a{
+    text-decoration: none;
+    font-family: sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: orange;
+}
+
+span{
+    color: purple;
+}
+
+.head-writeup{
+    font-family: sans-serif;
+    font-weight: 800;
+    font-size: 2.2rem;
+}
+
+h1{
+    border: none;
+    margin: 15px 0;
+    
+}
+/* HEADER END */
+
+/* MAIN START */
+img{
+    width: 300px;
+    float: left;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+
+.nature{
+    display: inline-block;
+    width: 740px;
+}
+
+.construction{
+    float: right;
+    width: 700px;
+}
+
+p{
+    font-family: sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+h2{
+    font-weight: 800;
+    font-size: 2rem;
+}
+/* MAIN END */
+
+/* FOOTER START */
+footer{
+    text-align: end;
+    margin-top: 13rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: purple;
+}
+/* FOOTER END */
+
+/* MEDIA QUERIES START */
+@media (min-width:300px) and (max-width: 500px){
+   body{
+    margin: 3px;
+   }
+   
+    /* MAIN START */
+img{
+    margin-left: 10px;
+}
+
+    .nature{
+        width: 100%;
+    }
+    
+    .construction{
+        width: 100%;
+    }
+    
+    p{
+        font-family: sans-serif;
+        font-weight: 700;
+        font-size: 16px;
+    }
+    
+    h2{
+        font-weight: 800;
+        font-size: 2rem;
+    }
+    /* MAIN END */
+    
+    /* FOOTER START */
+    footer{
+        text-align: start;
+        font-size: 1rem;
+        font-weight: 600;
+        color: purple;
+        margin-right: 100px;
+    }
+}
+
+@media (min-width: 500px) and (max-width: 796px){
+    /* HEADER START */
+    .head-writeup{
+        font-size: 2.5rem;
+        width: 100%;
+    }
+    /* HEADER END */
+    
+    /* MAIN START */
+    img{
+        width: 300px
+    }
+    
+    .nature{
+        width: 100%;
+    }
+    
+    .construction{
+        width: 100%;
+    }
+    /* MAIN END */
+    
+    /* FOOTER START */
+    footer{
+        font-size: 1rem;
+        color: purple;
+    }
+}
+
+@media (min-width: 802px) and (max-width: 1450px){
+    body{
+        height: 100vh;
+    }
+    
+    /* HEADER START */
+    a{
+        font-size: 1.5rem;
+    }
+    
+    .head-writeup{
+        font-size: 2.5rem;
+    }
+    /* HEADER END */
+    
+    /* MAIN START */
+    img{
+        width: 300px;
+
+    }
+    
+    .nature{
+    width: 100%;
+    margin-bottom: 3rem;
+    }
+    
+    .construction{
+        width: 100%;
+        margin-bottom: 3rem;
+    }
+    /* MAIN END */
+}
+
+
+@media (min-width: 1450px) and (max-width: 1570px){
+    body{
+        margin: 5px;
+    }
+}
+
+@media (min-width:1451px) and (max-width:1462px){
+    body{
+        margin: 1px;
+    }
+}
